@@ -388,9 +388,10 @@ function Privacy() {
         memory for the duration of the WebSocket connection so that it can send
         status updates for your account. The service code does not write this
         access token to its application logs or save it in an application
-        database. Render may process connection and service-operational
-        information, including service logs, under its own terms and retention
-        practices.
+        database. The Render service used for these updates is hosted in
+        Oregon, United States. Render may process connection and
+        service-operational information, including service logs, under its own
+        terms and retention practices.
       </p>
       <p>
         We may also use other hosting and infrastructure providers to operate
