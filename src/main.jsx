@@ -14,7 +14,11 @@ function Header() {
   return (
     <header className="header">
       <Link to="/" className="brand" aria-label="SM mart home">
-        <img className="brand-logo" src="https://jabzndbdybeeugoypboz.supabase.co/storage/v1/object/public/royalwood/banners/logo_transparent.png" alt="SM mart logo" />
+        <img
+          className="brand-logo"
+          src="https://jabzndbdybeeugoypboz.supabase.co/storage/v1/object/public/royalwood/banners/logo_transparent.png"
+          alt="SM mart logo"
+        />
       </Link>
       <nav>
         <a href="/#about">About</a>
@@ -65,9 +69,9 @@ function Home() {
               <em>Good days.</em>
             </h1>
             <p className="hero-text">
-              Welcome to SM mart, a grocery brand operated by {business}.
-              We’re building a simpler way for customers to shop for everyday
-              grocery essentials.
+              Welcome to SM mart, a grocery brand operated by {business}. We’re
+              building a simpler way for customers to shop for everyday grocery
+              essentials.
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="#about">
@@ -265,14 +269,18 @@ function Contact() {
               <span className="contact-icon">✉</span>
               <div>
                 <small>EMAIL</small>
-                <p><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
+                <p>
+                  <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+                </p>
               </div>
             </div>
             <div className="contact-row">
               <span className="contact-icon">☎</span>
               <div>
                 <small>PHONE</small>
-                <p><a href={`tel:${CONTACT_PHONE}`}>{CONTACT_PHONE}</a></p>
+                <p>
+                  <a href={`tel:${CONTACT_PHONE}`}>{CONTACT_PHONE}</a>
+                </p>
               </div>
             </div>
             <div className="contact-row">
@@ -299,9 +307,7 @@ function PolicyLayout({ title, updated, children }) {
         <Link to="/" className="back-link">
           ← Back to website
         </Link>
-        <div className="section-kicker">
-          {business.toUpperCase()} · SM MART
-        </div>
+        <div className="section-kicker">{business.toUpperCase()} · SM MART</div>
         <h1>{title}</h1>
         <p className="policy-updated">Last updated: {updated}</p>
         {children}
@@ -333,8 +339,8 @@ function Privacy() {
       </p>
       <p>
         <strong>Delivery address and location:</strong> The delivery address you
-        provide and the map coordinates associated with a location you select
-        or save using the map feature.
+        provide and the map coordinates associated with a location you select or
+        save using the map feature.
       </p>
       <p>
         <strong>Order information:</strong> Products ordered, quantities,
@@ -351,11 +357,31 @@ function Privacy() {
       <h2>2. How We Use Your Information</h2>
       <p>We may use information to:</p>
       <ul>
-        <li>Create and authenticate your SM mart account and send WhatsApp verification codes.</li>
-        <li>Process, confirm, manage and deliver grocery orders.</li>
-        <li>Save and use delivery addresses and map coordinates for delivery.</li>
-        <li>Manage Cash on Delivery orders, cancellations and customer support.</li>
-        <li>Secure the service, troubleshoot issues, prevent misuse and comply with legal obligations.</li>
+        <li>
+          <p>
+            Create and authenticate your SM mart account and send WhatsApp
+            verification codes.
+          </p>
+        </li>
+        <li>
+          <p>Process, confirm, manage and deliver grocery orders.</p>
+        </li>
+        <li>
+          <p>
+            Save and use delivery addresses and map coordinates for delivery.
+          </p>
+        </li>
+        <li>
+          <p>
+            Manage Cash on Delivery orders, cancellations and customer support.
+          </p>
+        </li>
+        <li>
+          <p>
+            Secure the service, troubleshoot issues, prevent misuse and comply
+            with legal obligations.
+          </p>
+        </li>
       </ul>
 
       <h2>3. Third-Party Services</h2>
@@ -370,13 +396,13 @@ function Privacy() {
         <strong>Google Maps Platform (Maps, Places and Geocoding):</strong> We
         use Google Maps to display the delivery map and Google Places to search
         for addresses and retrieve details about a place you select. We also use
-        Google Geocoding to convert coordinates into a readable address when
-        you choose or adjust a delivery location. Depending on the feature you
-        use, the address-search text you enter, place identifiers, selected
-        address details and/or relevant location coordinates may be sent to
-        Google through our server-side functions or the map service so that
-        these features can work. Google processes this information under its
-        own terms and privacy policy.
+        Google Geocoding to convert coordinates into a readable address when you
+        choose or adjust a delivery location. Depending on the feature you use,
+        the address-search text you enter, place identifiers, selected address
+        details and/or relevant location coordinates may be sent to Google
+        through our server-side functions or the map service so that these
+        features can work. Google processes this information under its own terms
+        and privacy policy.
       </p>
       <p>
         <strong>Render:</strong> We use Render to host the service that provides
@@ -388,17 +414,17 @@ function Privacy() {
         memory for the duration of the WebSocket connection so that it can send
         status updates for your account. The service code does not write this
         access token to its application logs or save it in an application
-        database. The Render service used for these updates is hosted in
-        Oregon, United States. Render may process connection and
-        service-operational information, including service logs, under its own
-        terms and retention practices.
+        database. The Render service used for these updates is hosted in Oregon,
+        United States. Render may process connection and service-operational
+        information, including service logs, under its own terms and retention
+        practices.
       </p>
       <p>
         We may also use other hosting and infrastructure providers to operate
         and maintain SM mart. We may disclose information when required by law,
         in response to lawful requests, or where reasonably necessary to protect
-        users, the service or our legal rights. The providers described above
-        do not all receive every category of information.
+        users, the service or our legal rights. The providers described above do
+        not all receive every category of information.
       </p>
 
       <h2>4. Sharing of Information</h2>
@@ -406,20 +432,20 @@ function Privacy() {
         We do not sell personal information. We share information only as
         reasonably necessary to operate SM mart, including with service
         providers supporting authentication, hosting and communications, and
-        with personnel who need relevant order and delivery details to fulfil
-        an order.
+        with personnel who need relevant order and delivery details to fulfil an
+        order.
       </p>
 
       <h2>5. Delivery Location</h2>
       <p>
-        You can choose a delivery location by searching for an address, selecting
-        a Google Places suggestion, moving the map pin, entering address details
-        manually or choosing the current-location option after granting
-        foreground location permission. When you use current location, the app
-        obtains your device coordinates for that location-selection action.
-        Coordinates may be sent to Google Geocoding to resolve a readable
-        address, and the delivery address and associated coordinates you confirm
-        may be saved in Supabase and used to fulfil your order.
+        You can choose a delivery location by searching for an address,
+        selecting a Google Places suggestion, moving the map pin, entering
+        address details manually or choosing the current-location option after
+        granting foreground location permission. When you use current location,
+        the app obtains your device coordinates for that location-selection
+        action. Coordinates may be sent to Google Geocoding to resolve a
+        readable address, and the delivery address and associated coordinates
+        you confirm may be saved in Supabase and used to fulfil your order.
       </p>
       <p>
         Google Maps is used to display the map, and Google Places may process
@@ -439,12 +465,12 @@ function Privacy() {
 
       <h2>7. Data Retention</h2>
       <p>
-        We retain information for as long as reasonably necessary to provide
-        the service, manage accounts and orders, address disputes, maintain
-        security and meet applicable legal or accounting obligations. When an
-        account is deleted, we will delete or arrange deletion of associated
-        personal information, subject to information that must be retained for
-        legal compliance or other legitimate purposes.
+        We retain information for as long as reasonably necessary to provide the
+        service, manage accounts and orders, address disputes, maintain security
+        and meet applicable legal or accounting obligations. When an account is
+        deleted, we will delete or arrange deletion of associated personal
+        information, subject to information that must be retained for legal
+        compliance or other legitimate purposes.
       </p>
 
       <h2>8. Account Deletion and Privacy Requests</h2>
@@ -452,7 +478,9 @@ function Privacy() {
         You can initiate account deletion through the account-deletion option
         inside the SM mart app. If you cannot access the app, visit our{" "}
         <Link to="/delete-account">account deletion request page</Link> or email{" "}
-        <a href={`mailto:${CONTACT_EMAIL}?subject=SM%20mart%20Account%20Deletion%20Request`}>
+        <a
+          href={`mailto:${CONTACT_EMAIL}?subject=SM%20mart%20Account%20Deletion%20Request`}
+        >
           {CONTACT_EMAIL}
         </a>{" "}
         with “SM mart Account Deletion Request” in the subject line. Please do
@@ -460,9 +488,9 @@ function Privacy() {
         verify your identity before processing a request.
       </p>
       <p>
-        We will process verified requests within a reasonable period, subject
-        to applicable legal requirements. Certain order or transaction records
-        may need to be retained where required by law or for legitimate purposes
+        We will process verified requests within a reasonable period, subject to
+        applicable legal requirements. Certain order or transaction records may
+        need to be retained where required by law or for legitimate purposes
         such as resolving disputes or preventing fraud. You may also contact us
         to ask questions about your information or request correction of
         inaccurate information.
@@ -471,10 +499,10 @@ function Privacy() {
       <h2>9. Children’s Privacy</h2>
       <p>
         SM mart is a general grocery shopping service and is not intended to
-        knowingly collect children’s personal information in circumstances
-        where parental permission or other safeguards are required by law. If
-        you believe a child has provided information inappropriately, contact
-        us so we can review the matter.
+        knowingly collect children’s personal information in circumstances where
+        parental permission or other safeguards are required by law. If you
+        believe a child has provided information inappropriately, contact us so
+        we can review the matter.
       </p>
 
       <h2>10. International Processing</h2>
@@ -518,14 +546,18 @@ function DeleteAccount() {
       <ol>
         <li>Open your email application using the button below.</li>
         <li>Use the subject “SM mart Account Deletion Request”.</li>
-        <li>Include the phone number associated with your SM mart account, including its country code, so we can identify the account. Do not include your password or OTP.</li>
+        <li>
+          Include the phone number associated with your SM mart account,
+          including its country code, so we can identify the account. Do not
+          include your password or OTP.
+        </li>
         <li>We may contact you to verify the request before processing it.</li>
       </ol>
       <p>
         We will process verified requests within a reasonable period. Account
-        information will be deleted subject to applicable legal requirements
-        and records that must be retained for legitimate purposes, such as
-        legal compliance or dispute resolution.
+        information will be deleted subject to applicable legal requirements and
+        records that must be retained for legitimate purposes, such as legal
+        compliance or dispute resolution.
       </p>
       <p>
         <a
