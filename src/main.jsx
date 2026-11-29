@@ -312,7 +312,7 @@ function PolicyLayout({ title, updated, children }) {
 }
 function Privacy() {
   return (
-    <PolicyLayout title="Privacy Policy" updated="28 October 2026">
+    <PolicyLayout title="Privacy Policy" updated="29 November 2026">
       <p>
         {business} (“we”, “us” or “our”) operates SM mart, a grocery shopping
         application and related services. This Privacy Policy explains how we
@@ -360,18 +360,44 @@ function Privacy() {
 
       <h2>3. Third-Party Services</h2>
       <p>
-        SM mart uses Supabase for backend services, including authentication and
-        application data storage and management. We use Meta/WhatsApp services
-        to send account verification messages. These services may process
-        information needed to provide their respective functions, subject to
-        their own terms and privacy practices. We may also use hosting and
-        infrastructure providers to operate and maintain the service.
+        SM mart uses Supabase for backend services, including account
+        authentication, application data storage and management, and server-side
+        functions. We use Meta/WhatsApp services to send account verification
+        messages. These providers process information needed to provide their
+        respective services, subject to their own terms and privacy practices.
       </p>
       <p>
-        We may disclose information when required by law, in response to lawful
-        requests, or where reasonably necessary to protect users, the service or
-        our legal rights. We do not claim that every provider receives every
-        category of information.
+        <strong>Google Maps Platform (Maps, Places and Geocoding):</strong> We
+        use Google Maps to display the delivery map and Google Places to search
+        for addresses and retrieve details about a place you select. We also use
+        Google Geocoding to convert coordinates into a readable address when
+        you choose or adjust a delivery location. Depending on the feature you
+        use, the address-search text you enter, place identifiers, selected
+        address details and/or relevant location coordinates may be sent to
+        Google through our server-side functions or the map service so that
+        these features can work. Google processes this information under its
+        own terms and privacy policy.
+      </p>
+      <p>
+        <strong>Render:</strong> We use Render to host the service that provides
+        live order-status updates. When you are signed in and the order screen
+        connects to this service, the app sends your Supabase session access
+        token to Render so the service can authenticate your session. The
+        service validates the token with Supabase Authentication and, after
+        successful validation, keeps your authenticated user identifier in
+        memory for the duration of the WebSocket connection so that it can send
+        status updates for your account. The service code does not write this
+        access token to its application logs or save it in an application
+        database. Render may process connection and service-operational
+        information, including service logs, under its own terms and retention
+        practices.
+      </p>
+      <p>
+        We may also use other hosting and infrastructure providers to operate
+        and maintain SM mart. We may disclose information when required by law,
+        in response to lawful requests, or where reasonably necessary to protect
+        users, the service or our legal rights. The providers described above
+        do not all receive every category of information.
       </p>
 
       <h2>4. Sharing of Information</h2>
@@ -385,10 +411,21 @@ function Privacy() {
 
       <h2>5. Delivery Location</h2>
       <p>
-        When you choose a delivery location on a map, the address and associated
-        coordinates may be saved and used to deliver your order. Selecting a
-        location on a map does not, by itself, mean that SM mart continuously
-        tracks your device.
+        You can choose a delivery location by searching for an address, selecting
+        a Google Places suggestion, moving the map pin, entering address details
+        manually or choosing the current-location option after granting
+        foreground location permission. When you use current location, the app
+        obtains your device coordinates for that location-selection action.
+        Coordinates may be sent to Google Geocoding to resolve a readable
+        address, and the delivery address and associated coordinates you confirm
+        may be saved in Supabase and used to fulfil your order.
+      </p>
+      <p>
+        Google Maps is used to display the map, and Google Places may process
+        address-search text and the place you select to return address
+        suggestions and place details. You can enter an address manually if you
+        do not grant location permission. SM mart does not use this feature for
+        continuous or background location tracking.
       </p>
 
       <h2>6. Data Security</h2>
