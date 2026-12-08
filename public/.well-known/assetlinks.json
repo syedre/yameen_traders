@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sprout.grocery",
+      "sha256_cert_fingerprints": [
+        "9F:5B:81:2E:65:28:28:EC:01:F4:A4:13:FB:E2:2F:36:7E:4A:9F:FE:78:CA:97:3A:95:85:9E:C0:EC:C5:CA:43"
+      ]
+    }
+  }
+]
