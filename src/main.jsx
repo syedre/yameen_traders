@@ -640,60 +640,24 @@ function Terms() {
 
 function Download() {
   React.useEffect(() => {
-    document.title = "Download SM mart CPT";
     const ua = navigator.userAgent || "";
     const isAndroid = /Android/i.test(ua);
-    const isAppleMobile = /iPhone|iPad|iPod/i.test(ua) ||
+    const isAppleMobile =
+      /iPhone|iPad|iPod/i.test(ua) ||
       (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
     const destination = isAndroid
       ? "https://play.google.com/store/apps/details?id=com.sprout.grocery"
       : isAppleMobile
         ? "https://apps.apple.com/in/app/sm-mart-cpt/id6829971129"
         : null;
+
     if (destination) {
-      const timer = window.setTimeout(() => window.location.replace(destination), 900);
-      return () => window.clearTimeout(timer);
+      window.location.replace(destination);
     }
   }, []);
 
-  return (
-    <main className="download-page">
-      <section className="download-card">
-        <img
-          className="download-logo"
-          src="https://jabzndbdybeeugoypboz.supabase.co/storage/v1/object/public/royalwood/banners/logo_transparent.png"
-          alt="SM mart logo"
-        />
-        <span className="download-kicker">YOUR EVERYDAY GROCERY APP</span>
-        <h1>Shop smarter with <em>SM mart CPT.</em></h1>
-        <p className="download-copy">
-          We’re opening the right app store for your device. If you are not
-          redirected automatically, choose your device below.
-        </p>
-        <div className="download-actions">
-          <a
-            className="download-store-button"
-            href="https://play.google.com/store/apps/details?id=com.sprout.grocery"
-          >
-            <span className="store-symbol" aria-hidden="true">▶</span>
-            <span><small>GET IT ON</small><strong>Google Play</strong></span>
-          </a>
-          <a
-            className="download-store-button"
-            href="https://apps.apple.com/in/app/sm-mart-cpt/id6829971129"
-          >
-            <span className="store-symbol apple-symbol" aria-hidden="true">●</span>
-            <span><small>DOWNLOAD ON THE</small><strong>App Store</strong></span>
-          </a>
-        </div>
-        <p className="download-help">
-          Having trouble? Open this page in your phone’s browser and tap your store.
-        </p>
-        <Link to="/" className="download-home">Visit SM mart website</Link>
-      </section>
-      <footer className="download-footer">© {new Date().getFullYear()} SM mart CPT</footer>
-    </main>
-  );
+  return null;
 }
 
 function NotFound() {
